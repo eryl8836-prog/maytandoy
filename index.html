@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>My Pink Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #ffc6e5; /* Pink background */
+        }
+
+        header {
+            background: #c2185b;
+            padding: 15px 20px;
+            color: white;
+            position: sticky;
+            top: 0;
+        }
+
+        nav a {
+            color: white;
+            margin: 0 15px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffebf5;
+        }
+
+        section {
+            padding: 60px 20px;
+            max-width: 900px;
+            margin: auto;
+        }
+
+        h2 {
+            border-left: 5px solid #c2185b;
+            padding-left: 10px;
+        }
+
+        /* PROJECT CARDS */
+        .project {
+            background: white;
+            padding: 20px;
+            margin: 15px 0;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .project:hover {
+            background: #ffe3f2;
+        }
+
+        .project-details {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background: #fff0f8;
+            border-left: 3px solid #c2185b;
+        }
+
+        /* CONTACT FORM */
+        input, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 10px;
+            border-radius: 5px;
+            border: 1px solid #ccc;
+        }
+
+        button {
+            background: #c2185b;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            margin-top: 10px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #9b1348;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About Me</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<!-- HOME SECTION -->
+<section id="home">
+    <h2>Home</h2>
+    <p>Welcome to my personal website! Scroll around to learn more about me and my work.</p>
+</section>
+
+<!-- ABOUT SECTION -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>Hello! I'm a developer/designer/creator (your role here). I enjoy building projects, solving problems, and learning new technologies.</p>
+</section>
+
+<!-- PROJECT SECTION -->
+<section id="projects">
+    <h2>Projects</h2>
+
+    <div class="project" onclick="toggleDetails('p1')">
+        <h3>Project 1</h3>
+        <div class="project-details" id="p1">
+            <p>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>The Story in the Book</title>
+    <style>
+        body {
+            background-image: url('cute.jpg');
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            font-family: "Georgia", serif;
+            margin: 0;
+            padding: 0;
+            color: #222;
+        }
+
+        /* Soft vignette glow without covering the picture */
+        body::before {
+            content: "";
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: radial-gradient(circle, rgba(255,255,255,0.2) 0%, rgba(0,0,0,0.35) 100%);
+            pointer-events: none;
+        }
+
+        .container {
+            background: rgba(255, 255, 255, 0.70);
+            width: 70%;
+            margin: 50px auto;
+            padding: 40px;
+            border-radius: 15px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.4);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(255,255,255,0.4);
+            position: relative;
+            z-index: 1;
+        }
+
+        h1 {
+            text-align: center;
+            font-size: 2.8em;
+            margin-bottom: 10px;
+            color: #2b2b2b;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            font-size: 1.8em;
+            color: #444;
+            border-left: 5px solid #888;
+            padding-left: 10px;
+        }
+
+        p {
+            line-height: 1.8em;
+            text-indent: 40px;
+            font-size: 1.15em;
+        }
+
+        .footer {
+            margin-top: 30px;
+            font-size: 1.1em;
+        }
+
+        img.story-img {
+            display: block;
+            margin: 20px auto;
+            border-radius: 12px;
+            box-shadow: 0 6px 16px rgba(0,0,0,0.4);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h1>The Story in the Book</h1>
+        <hr>
+
+        <h2>Chapter 1</h2>
+
+        <p>
+            Molly had been staring out of her window for about an hour now. 
+            On her desk, lying between copies of <i>Nature</i>, <i>New Scientist</i>, 
+            and all the other scientific journals her work had appeared in, 
+            was a well-thumbed copy of <i>On The Road</i>. It had been Molly’s favorite 
+            book since college, and the longer she spent in these four walls, 
+            the more she felt she needed to be free.
+        </p>
+
+        <p>
+            She had spent the last ten years in this room, sitting under a poster 
+            with an Oscar Wilde quote proclaiming that “Work is the refuge of 
+            people who have nothing better to do.” Although many considered her 
+            pioneering work—unraveling the secrets of llama DNA—to be an 
+            outstanding achievement, Molly <i>did</i> think she had something better to do.
+        </p>
+
+        <img src="RYL.jpg" width="150" height="150" class="story-img" alt="Image">
+
+        <div class="footer">
+            <p><strong>Submitted by:</strong> TANDOY ERYL MAY</p>
+            <p><strong>Submitted to:</strong> SHERWIN SANGALANG</p>
+            <p><strong>Section:</strong> BSIT-1F</p>
+        </div>
+    </div>
+</body>
+</html>
+
+
+            .</p>
+        </div>
+    </div>
+
+    <div class="project" onclick="toggleDetails('p2')">
+        <h3>Project 2</h3>
+        <div class="project-details" id="p2">
+            <p>
+                
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chicken Adobo Recipe</title>
+
+    <style>
+        body {
+            background-image: url('adobo.png');
+            background-size: cover;
+            background-position: center;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: #333;
+        }
+
+        .container {
+            max-width: 800px;
+            background: rgba(255, 255, 255, 0.65); /* MORE SEE-THROUGH */
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+        }
+
+        h1, h2 {
+            text-align: center;
+            color: #333;
+        }
+
+        h2 {
+            color: #555;
+            margin-bottom: 10px;
+        }
+
+        ul, ol {
+            line-height: 1.8;
+        }
+
+        .profile {
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .profile img {
+            border-radius: 10px;
+            width: 170px;
+            height: 170px;
+            object-fit: cover;
+        }
+
+        .submitted {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 16px;
+        }
+
+        .submitted b {
+            color: #222;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <h2>Chicken Adobo Recipe</h2>
+
+        <h1>Ingredients</h1>
+        <ul>
+            <li>1 kg chicken, cut into pieces</li>
+            <li>1/2 cup soy sauce</li>
+            <li>1/2 cup vinegar</li>
+            <li>4 cloves garlic, minced</li>
+            <li>1 onion, sliced</li>
+            <li>1 bay leaf</li>
+            <li>1 tsp whole peppercorns</li>
+            <li>1 tbsp cooking oil</li>
+            <li>Salt to taste</li>
+            <li>Optional: Sugar to balance flavor</li>
+        </ul>
+
+        <h1>Directions</h1>
+        <ol>
+            <li>Marinate chicken in soy sauce, vinegar, garlic, onion, bay leaf, and peppercorns for 30 minutes.</li>
+            <li>Heat oil in a pan and brown the chicken pieces.</li>
+            <li>Pour in the marinade, bring to a boil, then simmer covered for 30–40 minutes until tender.</li>
+            <li>Adjust seasoning with salt and sugar if needed.</li>
+            <li>Serve hot with rice.</li>
+        </ol>
+
+        <div class="profile">
+            <img src="ryl.jpg" alt="Profile Image">
+        </div>
+
+        <div class="submitted">
+            <p>
+                Submitted by: <b>TANDOY ERYL MAY</b><br>
+                Submitted to: <b>SHERWIN SANGALANG</b><br>
+                BSIT-1F
+            </p>
+        </div>
+    </div>
+</body>
+</html>
+
+
+
+
+            </p>
+        </div>
+    </div>
+
+    <div class="project" onclick="toggleDetails('p3')">
+        <h3>Project 3</h3>
+        <div class="project-details" id="p3">
+            <p>
+                
+
+<html>
+<head>
+    <title>Eryl's Tea Order Form</title>
+    <style>
+        body {
+            background-image: url('ttt.jpg');
+            background-size: cover;
+            font-family: Arial;
+        }
+        .box {
+            background: #ffffffc7;
+            padding: 20px;
+            width: 500px;
+            margin: 20px;
+            border-radius: 10px;
+        }
+        label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+<div class="box">
+    <h1>Eryl's Tea Order Form</h1>
+
+    <!-- Personal Info -->
+    <label>First Name:</label><br>
+    <input type="text" id="fname"><br>
+
+    <label>Last Name:</label><br>
+    <input type="text" id="lname"><br>
+
+    <label>Email:</label><br>
+    <input type="email" id="email"><br>
+
+    <label>Contact Number:</label><br>
+    <input type="text" id="contact"><br>
+
+    <label>Preferred Delivery Date:</label><br>
+    <input type="date" id="date"><br><br>
+
+    <!-- Size -->
+    <label>Size:</label><br>
+    <input type="radio" name="size" value="30"> Small (₱30)<br>
+    <input type="radio" name="size" value="40"> Medium (₱40)<br>
+    <input type="radio" name="size" value="50"> Large (₱50)<br><br>
+
+    <!-- Flavors -->
+    <label>Flavor:</label><br>
+    <input type="checkbox" class="flavor" value="0"> Okinawa<br>
+    <input type="checkbox" class="flavor" value="0"> Chocolate<br>
+    <input type="checkbox" class="flavor" value="0"> Cookies & Cream<br>
+    <input type="checkbox" class="flavor" value="0"> Taro<br>
+    <input type="checkbox" class="flavor" value="0"> Rocky Road<br>
+    <input type="checkbox" class="flavor" value="0"> Mocha<br>
+    <input type="checkbox" class="flavor" value="0"> Red Velvet<br>
+    <input type="checkbox" class="flavor" value="0"> Winter Melon<br><br>
+
+    <!-- Add-ons -->
+    <label>Add-ons (₱10 each):</label><br>
+    <input type="checkbox" class="addon" value="10"> Pearl<br>
+    <input type="checkbox" class="addon" value="10"> Sprinkles<br>
+    <input type="checkbox" class="addon" value="10"> Oreo<br>
+    <input type="checkbox" class="addon" value="10"> Jelly<br><br>
+
+    <!-- Payment Method -->
+    <label>Payment Method:</label><br>
+    <input type="radio" name="payment"> Cash 
+    <input type="radio" name="payment"> Gcash 
+    <input type="radio" name="payment"> Credit Card<br><br>
+
+    <!-- Amount Paid -->
+    <label>Amount Paid:</label><br>
+    <input type="number" id="amountPaid" min="0" value="0"><br><br>
+
+    <label>Additional Notes:</label><br>
+    <textarea cols="50" rows="5" id="notes">Enter your comments...</textarea><br><br>
+
+    <!-- Total -->
+    <button onclick="calculateTotal()">Calculate Total</button>
+    <!-- Submit Button -->
+    <button onclick="submitOrder()">Submit Order</button>
+
+    <h2>Total Price: ₱<span id="total">0</span></h2>
+    <h2>Change: ₱<span id="change">0</span></h2>
+</div>
+
+
+<!-- RECEIPT BOX -->
+<div class="box" id="receipt" style="display:none;">
+    <h2>Order Receipt</h2>
+
+    <p><strong>Name:</strong> <span id="r_name"></span></p>
+    <p><strong>Email:</strong> <span id="r_email"></span></p>
+    <p><strong>Contact:</strong> <span id="r_contact"></span></p>
+    <p><strong>Delivery Date:</strong> <span id="r_date"></span></p>
+
+    <p><strong>Size:</strong> <span id="r_size"></span></p>
+    <p><strong>Flavor(s):</strong> <span id="r_flavor"></span></p>
+    <p><strong>Add-ons:</strong> <span id="r_addons"></span></p>
+
+    <p><strong>Notes:</strong> <span id="r_notes"></span></p>
+
+    <h3><strong>Total Price:</strong> ₱<span id="r_total"></span></h3>
+    <h3><strong>Amount Paid:</strong> ₱<span id="r_paid"></span></h3>
+    <h3><strong>Change:</strong> ₱<span id="r_change"></span></h3>
+</div>
+
+
+<script>
+function calculateTotal() {
+    let total = 0;
+
+    // Size
+    let size = document.querySelector('input[name="size"]:checked');
+    let sizeText = "";
+    if (size) {
+        total += parseInt(size.value);
+        sizeText = size.nextSibling.textContent.trim();
+    }
+
+    // Add-ons
+    let addons = document.querySelectorAll('.addon:checked');
+    let addonList = [];
+    addons.forEach(a => {
+        total += parseInt(a.value);
+        addonList.push(a.nextSibling.textContent.trim());
+    });
+
+    // Flavors
+    let flavors = document.querySelectorAll('.flavor:checked');
+    let flavorList = [];
+    flavors.forEach(f => {
+        flavorList.push(f.nextSibling.textContent.trim());
+    });
+
+    // Amount Paid
+    let amountPaid = parseFloat(document.getElementById("amountPaid").value) || 0;
+
+    // Change
+    let change = amountPaid - total;
+    if (change < 0) change = 0;
+
+    // Update total + change on page
+    document.getElementById("total").innerText = total;
+    document.getElementById("change").innerText = change;
+
+    // Fill receipt
+    document.getElementById("r_name").innerText =
+        document.getElementById("fname").value + " " + document.getElementById("lname").value;
+
+    document.getElementById("r_email").innerText = document.getElementById("email").value;
+    document.getElementById("r_contact").innerText = document.getElementById("contact").value;
+    document.getElementById("r_date").innerText = document.getElementById("date").value;
+
+    document.getElementById("r_size").innerText = sizeText || "None";
+    document.getElementById("r_flavor").innerText = flavorList.join(", ") || "None";
+    document.getElementById("r_addons").innerText = addonList.join(", ") || "None";
+
+    document.getElementById("r_notes").innerText = document.getElementById("notes").value;
+
+    document.getElementById("r_total").innerText = total;
+    document.getElementById("r_paid").innerText = amountPaid;
+    document.getElementById("r_change").innerText = change;
+
+    // Show receipt
+    document.getElementById("receipt").style.display = "block";
+}
+
+// Submit order function
+function submitOrder() {
+    // Ensure total is calculated first
+    calculateTotal();
+
+    // Show a confirmation alert
+    alert("Thank you! Your order has been submitted.");
+
+    // Reset the form fields
+    document.getElementById("fname").value = "";
+    document.getElementById("lname").value = "";
+    document.getElementById("email").value = "";
+    document.getElementById("contact").value = "";
+    document.getElementById("date").value = "";
+    document.querySelectorAll('input[name="size"]').forEach(el => el.checked = false);
+    document.querySelectorAll('.flavor').forEach(el => el.checked = false);
+    document.querySelectorAll('.addon').forEach(el => el.checked = false);
+    document.querySelectorAll('input[name="payment"]').forEach(el => el.checked = false);
+    document.getElementById("amountPaid").value = 0;
+    document.getElementById("notes").value = "Enter your comments...";
+    document.getElementById("total").innerText = 0;
+    document.getElementById("change").innerText = 0;
+    document.getElementById("receipt").style.display = "none";
+}
+</script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+            </p>
+        </div>
+    </div>
+
+
+</div>
+    </div>
+
+    <div class="project" onclick="toggleDetails('p3')">
+        <h3>Project 3</h3>
+        <div class="project-details" id="p3">
+            <p><html>
+    <head>
+        <title>Layout</title>
+        <link rel="stylesheet" type="text/css" href="css/960_12_col.css" />
+        <style type="text/css">
+            @font-face {
+                font-family: 'QuicksandBook';
+                src: url('fonts/Quicksand_Book-webfont.eot');
+                src: url('fonts/Quicksand_Book-webfont.eot?#iefix') format('embedded-opentype'),
+                    url('fonts/Quicksand_Book-webfont.woff') format('woff'),
+                    url('fonts/Quicksand_Book-webfont.ttf') format('truetype'),
+                    url('fonts/Quicksand_Book-webfont.svg#QuicksandBook') format('svg');
+                font-weight: normal;
+                font-style: normal;}
+            body {
+                color: #ffffff;
+                background: #413f3b url("bg.jpg");
+                font-family: Georgia, "Times New Roman", Times, serif;
+                font-size: 90%;
+                margin: 0px;
+                text-align: center;}
+            a {
+                color: #b5c1ad;
+                text-decoration: none;}
+            a:hover {
+                color: #ffffff;}
+            .header {
+                background-image: url("bg-header.jpg");
+                padding: 0px 0px 0px 0px;
+                height: 100px;
+                position: fixed;
+                top: 0px;
+                width: 100%;
+                z-index: 50;}
+            .nav {
+                float: right;
+                font-family: QuicksandBook, Helvetica, Arial, sans-serif;
+                padding: 45px 0px 0px 0px;
+                text-align: right;}
+            .wrapper {
+                width: 960px;
+                margin: 0px auto;
+                background-image: url("bg-triangle.png");
+                background-repeat: no-repeat;
+                background-position: 0px 0px;
+                text-align: left;}
+            .logo {
+                margin-bottom: 20px;}
+            h1, h2 {
+                font-family: QuicksandBook, Helvetica, Arial, sans-serif;
+                font-weight: normal;
+                text-transform: uppercase;}
+            h1 {
+                font-size: 240%;
+                margin-top: 140px;}
+            .date {
+                font-family: Arial, Helvetica, sans-serif;
+                font-size: 75%;
+                color: #b5c1ad;}
+            .intro {
+                clear: left;
+                font-size: 90%;
+                line-height: 1.4em;}
+            .main-story{
+                background-image: url("triangle.jpg");
+                background-repeat: no-repeat;
+                background-position: 122px 142px;
+                height: 570px;}
+            .more-articles {
+                border-top: 1px solid #ffffff;
+                padding: 10px;}
+            .more-articles p {
+                border-bottom: 1px solid #807c72;
+                padding: 5px 0px 15px 0px;
+                font-size: 80%;}
+            .more-articles p:last-child {
+                border-bottom: none;}
+            .footer {
+                clear: both;
+                background: rgba(0, 0, 0, 0.2);
+                padding: 5px 10px;}
+            .footer p {
+                font-family: Helvetica, Arial, sans-serif;
+                font-size: 75%;
+                text-align: right;}
+            .footer a {
+                color: #807c72;}
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <div class="container_12">
+                <div class="grid_5">
+                    <img src="logo.jpg" alt="Pedal Faster - The modern bicycle magazine" width="216" height="37" class="logo" />
+                    <img src="header-triangle.png" alt="header-triangle.png" width="116" height="100" />
+                </div>
+                <div class="nav grid_7">
+                    <a href="">home</a> / <a href="">news</a> / <a href="">archives</a> / <a href="">about</a>/<a href="">contact</a>
+            </div>
+        </div>
+        <div class="wrapper">
+            <div class="main-story container_12">
+                <div class="grid_6 push_6">
+                    <h1><a href="">Fixed Gear Forever</a></h1>
+                </div>
+                <div class="intro grid_3 push_9">
+                    <p class="date">3 November 2025</p>
+                    <p>The veloheld combines minimalist design with superb quality. Devoid of excessive graphics and gear shift components, the veloheld product range delights us with its beauty and simplicity. The black and white (yin and yang?) bicycles feature a short wheelbase, a single gear and a narrow handlebar... All you need to explore the city streets.</p>
+                    <p>For those who want to create their bike themselves, the veloheld frames come in three sizes and two colours and are the perfect starting point. <a href="">Continue reading...</a></p>
+                </div>
+            </div><!-- .main-story -->
+            <div class="more-articles container_12">
+                <h2 class="grid_12"><a href="">More Articles</a></h2>
+                <div class="grid_3">
+                    <img src="more1.jpg" alt="The road ahead" width="220" height="125" />
+                    <p><a href="">On the Road: From the fixed gear fanatic's point of view</a></p>
+                    <p><a href="">Brand History: Pashley Cycles - hand-built in England</a></p>
+                    <p><a href="">Frame Wars: Innovations in cycle manufacture and repair</a></p>
+                </div>
+                <div class="grid_3">
+                    <img src="more2.jpg" alt="Sketchbook" width="220" height="125" />
+                    <p><a href="">Touring Diary: A sketchbook in your basket</a></p>
+                    <p><a href="">Top Ten Newcomers for 2012: A peek at what's to come</a></p>
+                    <p><a href="">InnerTube: The best cycling videos on the web</a></p>
+                </div>
+                <div class="grid_3">
+                    <img src="more3.jpg" alt="Repair shop sign" width="220" height="125" />
+                    <p><a href="">Product Review: All baskets were not created equal</a></p>
+                    <p><a href="">Going Public: Out &amp; about with the founder of Public</a></p>
+                    <p><a href="">Cycle Lane Defence: Know your rights</a></p>
+                </div>
+                <div class="grid_3">
+                    <img src="more4.jpg" alt="Schwinn Spitfire" width="220" height="125" />
+                    <p><a href="">Bicycle Hall of Fame: The 1958 Schwinn Spitfire</a></p>
+                    <p><a href="">Reader Survey: Share your thoughts with us!</a></p>
+                    <p><a href="">Chain Gang: The evolution of the humble bike chain</a></p>
+                </div>
+            </div><!-- .more-articles -->
+        </div><!-- .wrapper -->
+        <div class="footer clearfix">
+            <div class="container_12">
+                <p class="grid_12">Submitted by ERYL MAY E. TANDOY | Copyright &copy; 2025</a></p>
+            </div>
+        </div>
+    </body>
+</html></p>
+        </div>
+    </div>
+
+
+
+
+
+</section>
+
+<!-- CONTACT SECTION -->
+<section id="contact">
+    <h2>Contact</h2>
+    <form>
+        <input type="text" placeholder="Your Name" required />
+        <input type="email" placeholder="email.com" required />
+        <textarea rows="5" placeholder="Your Message"></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<script>
+    function toggleDetails(id) {
+        let box = document.getElementById(id);
+        box.style.display = box.style.display === "block" ? "none" : "block";
+    }
+</script>
+
+</body>
